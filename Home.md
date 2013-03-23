@@ -5,6 +5,9 @@ My First Java Game (Just to get my feet wet)
 ### Change log
 https://github.com/thefiscster510/glide/commits/master
 
+### How to play
+https://github.com/thefiscster510/glide/wiki/How-To-Play
+
 ### Download (v0.9.12a)
 
 Windows: https://dl.dropbox.com/u/74343404/Glide.exe 
