@@ -46,7 +46,7 @@ There are 3 types of enemies (Soon to be more) in the game.
 * ![Speed Demon](http://www.fiscalleti.com/glide/images/speed_demon.png) **Speed Demons**
 
     Speed Demons are the golden Invaders (Top Ranking). They will move faster than any Invader could, and drop Diamonds. You will get 5 points for any Speed Demon you destroy, and the diamond drop they drop will give you 15 more points.
-* ![Destructor](http://www.fiscalleti.com/glide/images/bomb.png)**Destructors**
+* ![Destructor](http://www.fiscalleti.com/glide/images/bomb.png) **Destructors**
    
     Destructors are the bombs that the main objective is based off of. They will take 15 Plasma Lasers to destroy, or a concentrated beam attack, or one MDB. Stop these from reaching the bottom to win the game.
 
