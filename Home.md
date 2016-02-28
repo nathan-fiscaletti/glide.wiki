@@ -8,7 +8,7 @@ https://github.com/thefiscster510/glide/commits/master
 ### How to play
 https://github.com/thefiscster510/glide/wiki/How-To-Play
 
-### Download (v0.9.12a)
+### Download (v1.0.66b)
 
 Latest Release (V1.0.66b Build 481) https://github.com/thefiscster510/glide/releases/tag/v1.0.66b
 
