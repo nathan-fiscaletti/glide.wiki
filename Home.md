@@ -10,9 +10,7 @@ https://github.com/thefiscster510/glide/wiki/How-To-Play
 
 ### Download (v0.9.12a)
 
-Windows: https://dl.dropbox.com/u/74343404/Glide.exe 
-
-Linux / Mac: https://dl.dropbox.com/u/74343404/Glide.jar
+Latest Release (V1.0.66b Build 481) https://github.com/thefiscster510/glide/releases/tag/v1.0.66b
 
 ### ScreenShots: 
 ![Main Menu](http://www.fiscalleti.com/images/glide.png)
